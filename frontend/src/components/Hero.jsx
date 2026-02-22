@@ -11,8 +11,8 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1765739099920-81a456008253?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxjb3Jwb3JhdGUlMjBidXN8ZW58MHx8fHwxNzcxNzI5MTgwfDA&ixlib=rb-4.1.0&q=85"
-          alt="WVS Transportes"
+          src="https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/7cgnrh57_28b3f500-93e6-4212-a841-0c3058d7cd05.jpg"
+          alt="Frota WVS Transportes"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/95 to-black/70"></div>

@@ -7,25 +7,25 @@ const services = [
     icon: Users,
     title: 'Transporte de Passageiros',
     description: 'Transporte seguro e confortável para grupos e excursões com motoristas experientes e veículos modernos.',
-    image: 'https://images.unsplash.com/photo-1756723701257-46513cd36fc1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHxidXMlMjB0cmFuc3BvcnR8ZW58MHx8fHwxNzcxNzI5MTg0fDA&ixlib=rb-4.1.0&q=85'
+    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/4usxizl0_bd6039f8-e36c-4cfc-8e33-7852034d9fb5.jpg'
   },
   {
     icon: Briefcase,
     title: 'Fretamento Empresarial',
     description: 'Soluções personalizadas de transporte corporativo para sua empresa, garantindo pontualidade e produtividade.',
-    image: 'https://images.pexels.com/photos/6307071/pexels-photo-6307071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940'
+    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/fs6idcp4_a6daa63d-715d-447c-9925-1cb914ce380d.jpg'
   },
   {
     icon: Music,
     title: 'Shows e Eventos',
     description: 'Transporte especializado para eventos, shows e festivais com toda a logística necessária.',
-    image: 'https://images.unsplash.com/photo-1768100677919-9bfef26fd651?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwyfHxjb3Jwb3JhdGUlMjBidXN8ZW58MHx8fHwxNzcxNzI5MTgwfDA&ixlib=rb-4.1.0&q=85'
+    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/1rh51s7k_931e76a9-5537-4c56-8189-7391c6508378.jpg'
   },
   {
     icon: GraduationCap,
     title: 'Rotas para UFG Campus Samambaia',
     description: 'Transporte diário confortável e seguro para estudantes e funcionários da UFG em Goiânia.',
-    image: 'https://images.unsplash.com/photo-1765739099920-81a456008253?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxjb3Jwb3JhdGUlMjBidXN8ZW58MHx8fHwxNzcxNzI5MTgwfDA&ixlib=rb-4.1.0&q=85'
+    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/uzzubmzm_0006df57-77d4-4e13-a84d-cf094df7b008.jpg'
   }
 ];
 

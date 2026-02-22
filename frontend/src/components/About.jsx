@@ -66,8 +66,8 @@ const About = () => {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden">
               <img 
-                src="https://images.pexels.com/photos/6307071/pexels-photo-6307071.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-                alt="WVS Transportes"
+                src="https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/4usxizl0_bd6039f8-e36c-4cfc-8e33-7852034d9fb5.jpg"
+                alt="Frota WVS Transportes"
                 className="w-full h-[600px] object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
