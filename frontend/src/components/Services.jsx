@@ -7,7 +7,7 @@ const services = [
     icon: Users,
     title: 'Transporte de Passageiros',
     description: 'Transporte seguro e confortável para grupos e excursões com motoristas experientes e veículos modernos.',
-    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/4usxizl0_bd6039f8-e36c-4cfc-8e33-7852034d9fb5.jpg'
+    image: 'https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/ut64dz9l_c0deaf6d-fce8-48b2-b0a6-c0adae82dd8e.jpg'
   },
   {
     icon: Briefcase,
@@ -58,6 +58,10 @@ const Services = () => {
                     src={service.image} 
                     alt={service.title}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    style={{
+                      filter: 'contrast(1.1) saturate(1.15) brightness(1.05)',
+                      imageRendering: 'crisp-edges'
+                    }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-zinc-900 via-zinc-900/50 to-transparent"></div>
                   <div className="absolute top-4 left-4 w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center">
