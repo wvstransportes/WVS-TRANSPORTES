@@ -28,12 +28,7 @@ const Hero = () => {
             </span>
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
-            WVS Transportes
-            <span className="block text-red-600 mt-2">e Turismo</span>
-          </h1>
-          
-          <p className="text-xl text-gray-300 mb-8 leading-relaxed">
+          <p className="text-2xl md:text-3xl text-gray-300 mb-8 leading-relaxed font-light">
             Soluções completas em transporte de passageiros, fretamento empresarial e turismo. 
             Segurança, conforto e pontualidade para sua empresa ou evento.
           </p>
