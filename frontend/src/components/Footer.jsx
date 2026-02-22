@@ -10,14 +10,12 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-gradient-to-br from-red-600 to-red-800 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">W</span>
-              </div>
-              <div>
-                <h3 className="text-white font-bold text-lg leading-tight">WVS Transportes</h3>
-                <p className="text-red-500 text-xs font-medium">e Turismo</p>
-              </div>
+            <div className="mb-4">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_wvs-transport/artifacts/5hj8vc29_WhatsApp%20Image%202026-02-22%20at%2000.09.57.jpeg"
+                alt="WVS Transportes e Turismo"
+                className="h-16 w-auto object-contain"
+              />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed mb-4">
               Excelência em transporte de passageiros, fretamento empresarial e turismo em Goiânia e região. 
